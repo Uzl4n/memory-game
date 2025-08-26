@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo da Memória</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>Jogo da Memória</h1>
+    
+    <div class="controls">
+      <label for="difficulty">Dificuldade:</label>
+      <select id="difficulty">
+        <option value="easy">Fácil</option>
+        <option value="medium">Médio</option>
+        <option value="hard">Difícil</option>
+      </select>
+      <button id="startBtn">Iniciar Jogo</button>
+    </div>
+
+    <div class="stats">
+      <p>Tentativas: <span id="attempts">0</span></p>
+      <p>Tempo: <span id="timer">00:00</span></p>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <div class="ranking">
+      <h2>Ranking Local</h2>
+      <ul id="rankingList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
